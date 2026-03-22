@@ -1,0 +1,72 @@
+# =========================
+# GENERAL
+# =========================
+.DS_Store
+Thumbs.db
+*.log
+*.swp
+*.swo
+*.tmp
+.env
+.env.*
+*.sqlite3
+
+# =========================
+# DJANGO / PYTHON (backend/)
+# =========================
+backend/__pycache__/
+backend/*.py[cod]
+backend/*$py.class
+
+# Virtual environments
+backend/venv/
+backend/env/
+backend/.venv/
+
+# Django specific
+backend/db.sqlite3
+backend/media/
+backend/staticfiles/
+
+# Migrations (optional - keep if needed)
+# backend/*/migrations/
+# !backend/*/migrations/__init__.py
+
+# =========================
+# REACT / NODE (frontend/)
+# =========================
+frontend/node_modules/
+frontend/build/
+frontend/.next/
+frontend/out/
+
+# Logs
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+
+# Environment files
+frontend/.env
+frontend/.env.local
+frontend/.env.development.local
+frontend/.env.test.local
+frontend/.env.production.local
+
+# =========================
+# IDE / EDITOR
+# =========================
+.vscode/
+.idea/
+*.iml
+
+# =========================
+# TEST / COVERAGE
+# =========================
+coverage/
+*.coverage
+htmlcov/
+
+# =========================
+# TYPESCRIPT (if using)
+# =========================
+*.tsbuildinfo
